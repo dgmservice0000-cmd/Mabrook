@@ -416,7 +416,7 @@ function renderCart() {
     .join('');
 
   const lines = cart.items.map((it, i) => `${i + 1}. ${findProduct(it.id).name} — ${formatFor(it.id, it.grams)}`);
-  const msg = `Hello Wahat Al Mabrook, I would like to order:\n\n${lines.join('\n')}\n\nPlease confirm availability and price. (Free delivery within 3 km of the store.) Thank you!`;
+  const msg = `Hello Wahat Al Mabrook, I would like to order:\n\n${lines.join('\n')}\n\nPlease confirm availability and price. Thank you!`;
   $('#sendOrder').href = waLink(msg);
 }
 
